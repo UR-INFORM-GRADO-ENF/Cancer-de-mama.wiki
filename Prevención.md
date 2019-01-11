@@ -1,4 +1,5 @@
-![https://github.com/UR-INFORM-GRADO-ENF/Cancer-de-mama/blob/master/Captura%20diapo%206.PNG](Prevención)
+![](https://github.com/UR-INFORM-GRADO-ENF/Cancer-de-mama/blob/master/Captura%20diapo%206.PNG)
+
 Las formas de prevención más utilizadas son la mamografía y la autoexploración:
 1. Mamografía: Es completamente indoloro, de duración menor a los 20 minutos. Se recomienda hacerla una vez al año a las mujeres mayores de 40 años, y si se padecen varios de los factores de riesgo a partir de los 30. El proceso se realiza en los camiones de mamografías y es llevado a cabo por las enfermeras, por lo que nuestro papel es decisivo, ya que se considera que la detección precoz aumenta más de un 30% las posibilidades de sobrevivir al cáncer de mama.
 2. Autoexploración: Tiene la ventaja de que nos la podemos realizar nosotras mismas en casa. Debe hacerse al terminar la regla. En el caso de las mujeres postmenopáusicsa se recomienda seleccionar un día al mes y todos los meses hacerlo ese mismo día. Ha y dos tipos: visual y táctil.
