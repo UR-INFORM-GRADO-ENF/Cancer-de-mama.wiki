@@ -5,3 +5,7 @@
 [Factores de riesgo P.2.](https://github.com/UR-INFORM-GRADO-ENF/Cancer-de-mama/wiki/Factores-de-riesgo-parte-2)
 
 [Prevencion](https://github.com/UR-INFORM-GRADO-ENF/Cancer-de-mama/wiki/Prevenci%C3%B3n)
+
+[Alertas](https://github.com/UR-INFORM-GRADO-ENF/Cancer-de-mama/wiki/Alertas)
+
+
