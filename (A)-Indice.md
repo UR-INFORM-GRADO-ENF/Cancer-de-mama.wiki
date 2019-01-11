@@ -14,6 +14,10 @@
 
 [Asociaciones](https://github.com/UR-INFORM-GRADO-ENF/Cancer-de-mama/wiki/Asociaciones)
 
+[Alertas preventivas en cáncer de mama P.1.](https://github.com/UR-INFORM-GRADO-ENF/Cancer-de-mama/wiki/Alertas-preventivas-en-c%C3%A1ncer-de--mama-P.1.)
+
+[Alertas preventivas en cáncer de mama P.2.](https://github.com/UR-INFORM-GRADO-ENF/Cancer-de-mama/wiki/Alertas-preventivas-en-c%C3%A1ncer-de--mama-P.2.)
+
 
 
 
