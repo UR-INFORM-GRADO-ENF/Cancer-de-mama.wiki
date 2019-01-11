@@ -8,4 +8,8 @@
 
 [Alertas](https://github.com/UR-INFORM-GRADO-ENF/Cancer-de-mama/wiki/Alertas)
 
+[Tratamientos](https://github.com/UR-INFORM-GRADO-ENF/Cancer-de-mama/wiki/Tratamiento)
+
+
+
 
