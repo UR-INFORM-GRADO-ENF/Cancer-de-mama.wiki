@@ -1,4 +1,5 @@
-![https://github.com/UR-INFORM-GRADO-ENF/Cancer-de-mama/blob/master/Captura%20diapo%204.PNG](Factores de riesgo pt. 1)
+![](https://github.com/UR-INFORM-GRADO-ENF/Cancer-de-mama/blob/master/Captura%20diapo%204.PNG)
+
 Los factores de riesgo son aquellos que, cuando una persona los padece, aumenta de manera considerativa sus posibilidades a padecer cáncer de mama:
 * Género femenino: las mujeres tienen 100 veces más de posibilidades de padecer cáncer de mama que los hombres, ya que tenemos las glándulas mamarias más desarrolladas, además de estar expuestas a mayores estímulos hormonales a lo largo de casi toda nuestra vida.
 * Edad: la edad es un factor muy importante, ya que a partir de los 45 años de edad aumentan un 18% las posibilidades de desarrollar un cáncer de mama; y a partir de los 50, un 77%. Las probabilidades caen en picado a partir de los 75 años.
