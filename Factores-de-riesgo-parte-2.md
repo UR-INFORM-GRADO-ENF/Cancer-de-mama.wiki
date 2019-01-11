@@ -1,4 +1,5 @@
-![https://github.com/UR-INFORM-GRADO-ENF/Cancer-de-mama/blob/master/Captura%20diapo%205.PNG](Factores de riesgo pt.2)
+![](https://github.com/UR-INFORM-GRADO-ENF/Cancer-de-mama/blob/master/Captura%20diapo%205.PNG)
+
 Otros factores de riesgo que hay que tener preentes:
 * Vida sedentaria
 * Sobrepeso (sobre todo en mujeres postmenopáusicas)
