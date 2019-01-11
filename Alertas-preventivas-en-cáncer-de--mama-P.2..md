@@ -1,0 +1,1 @@
+![](https://github.com/UR-INFORM-GRADO-ENF/Cancer-de-mama/blob/master/diapo12.PNG)
