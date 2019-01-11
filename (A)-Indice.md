@@ -18,6 +18,9 @@
 
 [Alertas preventivas en cáncer de mama P.2.](https://github.com/UR-INFORM-GRADO-ENF/Cancer-de-mama/wiki/Alertas-preventivas-en-c%C3%A1ncer-de--mama-P.2.)
 
+[Células T ayudan a combatir el cáncer de mama P.1.](https://github.com/UR-INFORM-GRADO-ENF/Cancer-de-mama/wiki/C%C3%A9lulas-T-ayudas-a-combatir-el-c%C3%A1ncer-de-mama-P.1.)
+
+[Células T ayudan a combatir el cancer de mama P.2.](https://github.com/UR-INFORM-GRADO-ENF/Cancer-de-mama/wiki/C%C3%A9lulas-T-ayudas-a-combatir-el-c%C3%A1ncer-de-mama-P.2.)
 
 
 
