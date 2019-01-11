@@ -1,4 +1,4 @@
-![https://github.com/UR-INFORM-GRADO-ENF/Cancer-de-mama/blob/master/Captura%20diapo%209.PNG](Datos)
+![](https://github.com/UR-INFORM-GRADO-ENF/Cancer-de-mama/blob/master/Captura%20diapo%209.PNG)
 Según la `Asociación Española Contra el Cáncer (AECC)`: 
 * El 30% de los tumores femeninos son provocados por la aparición de cáncer de mama.
 * El 12% de las mujeres españolas han padecido o van a padecer en un futuro cáncer de mama.
