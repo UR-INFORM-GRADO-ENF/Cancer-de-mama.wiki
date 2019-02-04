@@ -1,0 +1,9 @@
+[Artículo 2](https://github.com/UR-INFORM-GRADO-ENF/Cancer-de-mama/blob/master/Articulo2.pdf)
+Artículo 2: "Las células T ayudan a combatir el cáncer de mama"
+
+Resumen:El estudio publicado el pasado junio en Nature Medicine, describe el tratamiento de inmunoterapia que se le aplicó a una paciente de 49 años que padecía cáncer de mama y mostraba varias metástasis. Todo el proceso duró aproximadamente 2 años y es la primera que se consigue hacer desaparecer por completo el cáncer de mama mediante inmunoterapia cuando este se encuentra en un estado tan avanzado. 
+El tratamiento es altamente personalizado, ya que para desarrollarlo se han utilizado secuenciaciones de ARN y de exoma completo para identificar los puntos de mutación dentro del genoma de las neoplasias de la paciente. Más tarde se aislaron los linfocitos infiltrados en el tumor y se identificaron cuáles reaccionaban contra las mutaciones en los genes SLC3A2, ECPAS, CADPS2 y CTSB, que estaban presentes en el tumor. Luego, los investigadores inyectaron a la paciente aproximadamente 90 mil millones de esos linfocitos, cuyo objetivo eran los cuatro genes mutantes. Además, recibió otro tratamiento con  anticuerpos de muerte celular antiprogramada de proteína-1 dos días antes de los linfocitos T, junto con infusiones intravenosas de anticuerpos tres, seis y nueve semanas después. Finalmente los tumores desaparecieron.
+El tratamiento no funcionó en otros dos pacientes con cáncer de mama, pero sí en otros siete que padecían cáncer de colon, de hígado y de cuello de útero. Por lo tanto, todavía queda camino por recorrer hasta llegar a un punto definitivo. Aún así, la inmunoterapia es hoy en día el método más prometedor para erradicar el cáncer cuando este se encuentra es un estado tan avanzado.
+
+
+Link:https://github.com/UR-INFORM-GRADO-ENF/Cancer-de-mama/blob/master/Articulo2.pdf
